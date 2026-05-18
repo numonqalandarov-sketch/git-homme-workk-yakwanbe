@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    list-style: none;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: rgb(237, 235, 235);
+    padding: 20px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 50px;
+    max-width: 1200px;
+    margin: auto;
+    justify-content: space-between;
+}
+.nav_left{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.nav_left ul{
+    display: flex;
+    gap: 30px;
+}
+.register{
+    background-color: white;
+    border: none;
+}
+.login{
+    background-color: #38BFF2;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+}
+.nav_right{
+    display: flex;
+    gap: 20px;
+}
+.fa-bars{
+    color: orange;
+    font-size: 20px;
+    display: none !important;
+}
+header section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 0px;
+    position: relative;
+}
+.hero_left{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.hero_left h1{
+    font-size: 45px;
+}
+.hero_left button{
+    align-self: start;
+    background-color: #F15525;
+    border: none;
+    border-radius: 30px;
+    padding: 20px 50px;
+    color: white;
+}
+.scroll{
+    padding: 30px;
+    border-radius: 50%;
+    background-color: rgb(237, 235, 235);
+    position: absolute;
+    bottom: -50px;
+    left: 45%;
+}
+.scroll-in{
+    background-color: white;
+    padding: 10px;
+    border-radius: 50%;
+    
+}
+.title1{
+    
+    margin-top: 50px;
+    text-align: center;
+    font-size: 36px;
+}
+.box1{
+   
+    margin-left: 700px;
+    margin-top: -300px;
+}
+.boxbox{
+ margin-left: 120px;
+ margin-top: 100px;
+}
+.fbox{
+    background-color: #EAF2F5;
+    /* width: 1160px; */
+    height: 600px;
+}
+.title2{
+    font-size: 28px;
+}
+.text1{
+   font-size: 30px;
+    text-align: center;
+}
+.img{
+    width: 1200px;
+    height: 500px;
+    margin-left: 150px;
+}
+.ttex{
+    font-size: 20px;
+    text-align: center;
+}
+.teex{
+    font-size: 16px;
+    text-align: center;
+}
+.immg{
+    text-align: center;
+}
+.iimg{
+    margin-left: 250px;
+    width: 1160px;
+}
+.iiim{
+    width: 249px;
+    height: 70px;
+    border-radius: 10px;
+}   
+
+
+
+
+
+
+
+@media (max-width: 500px){
+    .nav_left ul, .register{
+        display: none;
+    }
+    .fa-bars{
+        display: block !important;
+    }
+}
